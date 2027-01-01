@@ -4,7 +4,7 @@ guidance for any agent, or human, working in this repository. the studio-wide ru
 
 ## laaabs.
 
-five people in madrid making native software, macOS first. the tools are open source, with no telemetry. the studio is `laaabs.` (lowercase, with the dot when it stands alone). products are lowercase too and are never typed in the web: baaar, clipboaaard, taaab, speaaak, caaapture, usaaage, islaaand, haaarness, finaaance.
+we make native software, macOS first. who we are is in the handbook (bylaaabs/handbook `studio/team.md`). the tools are open source, with no telemetry. the studio is `laaabs.` (lowercase, with the dot when it stands alone). products are lowercase too and are never typed in the web: baaar, clipboaaard, taaab, speaaak, caaapture, usaaage, islaaand, haaarness, finaaance.
 
 ## rules of the house
 
